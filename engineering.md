@@ -21,8 +21,11 @@ steps plus `suite_report`, and each package ships its own `*-mcp` server as a de
 surface.
 
 The suite is public and MIT-licensed: [github.com/Falsifyer/Defensible-CTI](https://github.com/Falsifyer/Defensible-CTI),
-with its tests and CI runs. The corpus it is evaluated against stays private; the code that
-applies the method does not.
+with its tests and [fictional demo](https://github.com/Falsifyer/Defensible-CTI/tree/main/demo).
+The [public evaluation data](https://github.com/Falsifyer/Defensible-CTI/tree/main/packages/cryptonym/evaluation)
+include labelled pairs, a small set of adjudicated cases and expected results. The external
+evaluation directory contains a protocol and a case template. The separate working collection
+of CTI research notes stays private.
 
 ## pir — a requirement tied to a decision
 
@@ -49,10 +52,9 @@ claim carries two axes — confidence and probability — kept separate. An exte
 filter admits a binary truth only when *independent* sources assert it; genuine
 disagreement is recorded as contested, not resolved by fiat.
 
-**Evidence.** An adjudicated corpus with a committed coverage baseline; STIX 2.1 output
-validated against the reference library in CI. The test count is reported by CI rather than
-copied here, because a number in prose goes stale: see the
-[workflow runs](https://github.com/Falsifyer/Defensible-CTI/actions).
+**Evidence.** The adjudicated cases include a coverage baseline. From a checkout of the suite,
+run `uv sync --frozen --all-packages --all-extras` and `uv run pytest -q` to reproduce the tests.
+Hosted results are available under [workflow runs](https://github.com/Falsifyer/Defensible-CTI/actions).
 
 ## assessment — a ledger of graded judgements
 
@@ -119,9 +121,6 @@ same identity claim differently two days apart. A contradiction between products
 failure, not a reader's discovery.
 
 ---
-
-The code is public and the runs are public; the corpus it is evaluated against is not. The
-method and the evidence are here — and I am glad to walk through any of them.
 
 *Every tool encodes a rule that stops you skipping the hard part: grade the claim, earn
 the truth, state what would change your mind.*
