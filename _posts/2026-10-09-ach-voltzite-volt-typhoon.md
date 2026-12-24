@@ -34,6 +34,11 @@ from a registry (`_data/claims/`), not typed into the table.*
 
 ## What changed from v1.3, and why
 
+<figure class="evidence-map">
+  <img src="/assets/voltzite.svg" width="360" height="258" alt="Entries E1, E4 and E9 converge on one observation, A-i." />
+  <figcaption><strong>Fig. 01</strong> &nbsp; Three entries, one observation about how researchers use the two names.</figcaption>
+</figure>
+
 | v1.3 | v2.0 | Why |
 |---|---|---|
 | One matrix: H1 same, H2 related, H3 brokered | Two matrices: **identity** and **mechanism** | H3 was compatible with H2, so the matrix could never refute it. A hypothesis that cannot lose is not being tested. |

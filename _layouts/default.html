@@ -42,6 +42,9 @@
 
   <a class="skip" href="#main">Skip to content</a>
 
+  {% if page.url == "/" %}
+  <header class="mast"><a class="brand-b" href="/"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M1 1H31L1 31Z M11 31L31 11V21L21 31Z" fill="currentColor"/></svg> Falsifyer / ME</a><nav aria-label="Sections" class="links"><a href="#work">Selected work</a><a href="/about/">About</a><a href="mailto:hola@martineliseo.es">Contact ↗</a></nav></header>
+  {% else %}
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="wordmark" href="{{ '/' | relative_url }}">
@@ -60,6 +63,7 @@
       </nav>
     </div>
   </header>
+  {% endif %}
 
   <main id="main">
     {{ content }}

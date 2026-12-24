@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 258" role="img" aria-label="Entries E1, E4 and E9 converge on one observation A-i">
+<defs>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r=".75" fill="#8caf9c"/>
+</pattern>
+</defs>
+<rect width="360" height="240" fill="url(#grid)"/>
+<g stroke="#136651" stroke-width="1.8" fill="none">
+<path d="M80 42C210 42 150 120 262 120M80 120H262M80 198C210 198 150 120 262 120"/>
+<g fill="#faf9f2">
+<circle cx="58" cy="42" r="22"/>
+<circle cx="58" cy="120" r="22"/>
+<circle cx="58" cy="198" r="22"/>
+</g>
+<circle cx="284" cy="120" r="42" fill="#075a48"/>
+<circle cx="284" cy="120" r="51" stroke-dasharray="2 4"/>
+</g>
+<g font-family="monospace" font-size="16" text-anchor="middle" fill="#105347">
+<text x="58" y="48">E1</text>
+<text x="58" y="126">E4</text>
+<text x="58" y="204">E9</text>
+<text x="284" y="128" font-size="24" fill="white">A-i</text>
+</g>
+</svg>

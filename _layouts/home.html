@@ -1,64 +1,27 @@
 ---
 layout: default
 ---
-{% assign products = site.posts %}
-<section class="hero">
-  <div class="wrap">
-    <p class="kicker"><span class="kicker-rule" aria-hidden="true"></span>Open-source threat intelligence · {{ site.time | date: "%Y" }}</p>
-    <h1 class="hero-title">Threat intelligence<br><em>for phishing response.</em></h1>
-    <p class="hero-lede">I’m Martín Eliseo Rodríguez Rodríguez. I use OSINT and infrastructure evidence to assess impersonation, recommend what to block and explain what remains unknown.</p>
-    <p><a href="/phishing-triage/">Read a two-minute phishing case →</a> · <a href="/about/">About and contact</a></p>
-    <dl class="hero-stats">
-      <div><dt>Products</dt><dd>{{ products | size }}</dd></div>
-      <div><dt>Grading</dt><dd>Two axes</dd></div>
-      <div><dt>Handling</dt><dd>TLP:CLEAR</dd></div>
-      <div><dt>Method</dt><dd>Declared</dd></div>
-    </dl>
-  </div>
-</section>
+<div class="portfolio-b">
+<div class="intro"><div><div class="label">Cyber Threat Analyst &nbsp; / &nbsp; Málaga, Spain</div><h1>Martín Eliseo<span class="period">.</span></h1>
+<p>I investigate phishing and digital fraud. Here I write about the groups behind cyberattacks and build tools to test how well the evidence supports an assessment.</p>
+<a class="cta" href="/about/">More about me &nbsp; →</a></div>
+<aside><div class="label">Featured analysis &nbsp; / &nbsp; Grandoreiro</div><h2>What changed after the arrests?</h2><p>The banking trojan kept spreading. Three research teams offered different explanations for who was running it. I compared their evidence.</p><a class="cta" href="/grandoreiro-actor-profile/">Read the profile &nbsp; ↗</a></aside></div>
+<div class="items" id="work"><h2 class="label">Selected work</h2>
+<a class="row" href="/ach-voltzite-volt-typhoon/"><span>Research</span><span class="voltzite"><span>Revisiting the link between VOLTZITE and Volt Typhoon</span><img src="/assets/voltzite.svg" alt="Three entries trace back to one observation" width="360" height="258"></span><em>↗</em></a>
+<a class="row" href="https://github.com/Falsifyer/Defensible-CTI"><span>Code</span>Defensible-CTI · Testing competing explanations in Python<em>↗</em></a>
+<a class="row" href="/phishing-triage/"><span>Fictional exercise</span>Following a phishing link from email to landing page<em>↗</em></a>
+<a class="row" id="method" href="/method/"><span>Method</span>How I assess sources and revise a judgement<em>↗</em></a></div>
 
-<section class="section" id="products">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title">Products</h2>
-      <p class="section-note">Actor profiles, assessments and method notes. Every claim is graded, and the grade can be diffed.</p>
-    </div>
-
-    <ol class="cards">
-      {% for post in products %}
-      {% assign summary = post.summary | default: "" %}
-      <li class="card">
-        <p class="card-meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-          {% if post.kind %}<span class="dot" aria-hidden="true">·</span>{{ post.kind }}{% endif %}
-        </p>
-        <h3 class="card-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        {% if summary != "" %}<p class="card-summary">{{ summary }}</p>{% endif %}
-        <span class="card-more" aria-hidden="true">Read the product <span>→</span></span>
-      </li>
-      {% endfor %}
-    </ol>
-  </div>
+<section class="items" id="products">
+  <h2 class="label">Research archive</h2>
+  {% for post in site.posts %}
+  <a class="row" href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>{{ post.title | escape }}<em aria-hidden="true">↗</em></a>
+  {% endfor %}
 </section>
-
-<section class="section section-alt" id="method">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title">The method</h2>
-      <p class="section-note">The standard the products are held to is public, so a reader can judge the work instead of trusting it.</p>
-    </div>
-    <ul class="links">
-      {% for p in site.header_pages %}
-        {% assign doc = site.pages | where: "path", p | first %}
-        {% if doc %}
-        <li class="link-item">
-          <a href="{{ doc.url | relative_url }}">
-            <span class="link-title">{{ doc.title | default: doc.name }}</span>
-            <span class="link-arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        {% endif %}
-      {% endfor %}
-    </ul>
-  </div>
-</section>
+<nav class="resources" aria-label="More about this work">
+  <a href="/engineering/">Engineering</a>
+  <a href="/requirements/">Requirements</a>
+  <a href="https://github.com/Falsifyer">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/martin-eliseo/">LinkedIn ↗</a>
+</nav>
+</div>

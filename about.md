@@ -1,19 +1,19 @@
 ---
 layout: page
 title: About
-kicker: "Who"
-description: "Cyber Threat Intelligence · Phishing investigations · OSINT"
+kicker: "Martín Eliseo"
+description: "Cyber Threat Analyst · Málaga, Spain"
 permalink: /about/
 ---
 
-I’m Martín Eliseo Rodríguez Rodríguez. Since January 2025 I have worked in cyber threat intelligence, investigating phishing and online impersonation. I work in Spanish and English.
+I’m Martín Eliseo Rodríguez Rodríguez. I work in cyber threat intelligence in Málaga, Spain, where I investigate phishing and online impersonation.
 
-I follow links from the original message through redirects and compare email headers, domain registration, DNS and TLS evidence with open sources. My reports explain the action I recommend, the uncertainty that remains and what would change my assessment.
+This is where I write about questions that take longer to answer. When two research teams give an operation different names, how much do they actually disagree? When the police arrest a group of operators, what happens to the malware they ran?
 
-[Which host should we block?](/phishing-triage/) walks through a fictional investigation. It shows why two apparently separate alerts can amount to a single source, and why a page capture changes the decision.
+I publish the sources behind each assessment and keep a record of revisions. One [change to my VOLTZITE assessment](/ach-voltzite-volt-typhoon/) shows how much a single repeated observation can matter.
 
-My training at the University of Málaga included supervised malware analysis. I keep laboratory exercises separate from professional casework. My [engineering notes](/engineering/) and [Defensible-CTI](https://github.com/Falsifyer/Defensible-CTI) document how I test analytical judgements.
+For a shorter example of my approach, [follow a fictional phishing investigation](/phishing-triage/). For the code, see [Defensible-CTI](https://github.com/Falsifyer/Defensible-CTI).
 
-[Email me](mailto:hola@martineliseo.es) · [LinkedIn](https://www.linkedin.com/in/martin-eliseo/) · [GitHub](https://github.com/Falsifyer)
+I write here in a personal capacity. If you have a source I missed or a different reading of the evidence, [get in touch](mailto:hola@martineliseo.es).
 
-Views are my own.
+[LinkedIn](https://www.linkedin.com/in/martin-eliseo/) · [GitHub](https://github.com/Falsifyer)
