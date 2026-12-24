@@ -2,22 +2,18 @@
 layout: page
 title: About
 kicker: "Who"
-description: "Martín Eliseo Rodríguez (Falsifyer): threat intelligence analysis and the engineering that makes it hold up."
+description: "Cyber Threat Intelligence · Phishing investigations · OSINT"
 permalink: /about/
 ---
 
-**Martín Eliseo Rodríguez, Falsifyer:** since 2025 in cyber threat intelligence, in a
-telecommunications security provider and in a malware-intelligence lab.
+I’m Martín Eliseo Rodríguez Rodríguez. Since January 2025 I have worked in cyber threat intelligence, investigating phishing and online impersonation. I work in Spanish and English.
 
-My work has been phishing and malicious-infrastructure investigation, indicator enrichment,
-ATT&CK mapping, and the YARA and Sigma content that turns an assessment into a detection.
+I follow links from the original message through redirects and compare email headers, domain registration, DNS and TLS evidence with open sources. My reports explain the action I recommend, the uncertainty that remains and what would change my assessment.
 
-Today I build the same thing with automation in the loop: human-reviewed rule generation,
-indicator pipelines and intelligence products that state their confidence and their gaps.
+[Which host should we block?](/phishing-triage/) walks through a fictional investigation. It shows why two apparently separate alerts can amount to a single source, and why a page capture changes the decision.
 
-The method is public and tested — [the reference implementation](https://github.com/falsifyer/Defensible-CTI),
-[the engineering pages](/engineering/) and [the code behind them](https://github.com/falsifyer) —
-and every claim on them carries its source.
+My training at the University of Málaga included supervised malware analysis. I keep laboratory exercises separate from professional casework. My [engineering notes](/engineering/) and [Defensible-CTI](https://github.com/Falsifyer/Defensible-CTI) document how I test analytical judgements.
 
-Contact: [hola@martineliseo.es](mailto:hola@martineliseo.es). All analysis is based on open
-sources; the views are my own.
+[Email me](mailto:hola@martineliseo.es) · [LinkedIn](https://www.linkedin.com/in/martin-eliseo/) · [GitHub](https://github.com/Falsifyer)
+
+Views are my own.
